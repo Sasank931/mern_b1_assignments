@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Scenery with Mountains</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    .sky {
+      background-color: skyblue;
+      height: 100vh;
+      position: relative;
+    }
+
+    .sun {
+      width: 50px;
+      height: 50px;
+      background-color: yellow;
+      border-radius: 50%;
+      position: absolute;
+      top: 30px;
+      right: 30px;
+    }
+
+    .grass {
+      background-color: green;
+      height: 100px;
+      width: 100%;
+      position: absolute;
+      bottom: 0;
+    }
+
+    .mountain {
+      width: 0;
+      height: 0;
+      border-left: 60px solid transparent;
+      border-right: 60px solid transparent;
+      border-bottom: 100px solid darkgreen;
+      position: absolute;
+      bottom: 100px;
+    }
+
+    .mountain1 { left: 30px; }
+    .mountain2 { left: 130px; }
+    .mountain3 { left: 230px; }
+
+    .tree {
+      position: absolute;
+      bottom: 100px;
+      left: 70%;
+    }
+
+    .trunk {
+      width: 15px;
+      height: 40px;
+      background-color: brown;
+      margin: auto;
+    }
+
+    .leaves {
+      width: 40px;
+      height: 40px;
+      background-color: darkgreen;
+      border-radius: 50%;
+      margin: auto;
+      margin-top: -10px;
+    }
+
+    .home {
+      position: absolute;
+      bottom: 100px;
+      right: 60px;
+      width: 70px;
+      height: 60px;
+      background-color: #ff4d4d;
+      border: 2px solid #aa0000;
+    }
+
+    .roof {
+      width: 0;
+      height: 0;
+      border-left: 35px solid transparent;
+      border-right: 35px solid transparent;
+      border-bottom: 30px solid #8b4513;
+      position: absolute;
+      bottom: 160px;
+      right: 60px;
+    }
+
+    .door {
+      width: 20px;
+      height: 30px;
+      background-color: brown;
+      position: absolute;
+      bottom: 100px;
+      right: 85px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sky">
+    <div class="sun"></div>
+
+    <!-- Mountains -->
+    <div class="mountain mountain1"></div>
+    <div class="mountain mountain2"></div>
+    <div class="mountain mountain3"></div>
+
+    <!-- Home -->
+    <div class="roof"></div>
+    <div class="home"></div>
+    <div class="door"></div>
+
+    <!-- Tree -->
+    <div class="tree">
+      <div class="trunk"></div>
+      <div class="leaves"></div>
+    </div>
+
+    <!-- Grass -->
+    <div class="grass"></div>
+  </div>
+</body>
+</html>
