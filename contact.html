@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact • Agentblazer Club</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="anurag-logo-2.png" alt="Anurag University Logo" class="brand-logo uni-logo" />
+        <img src="Agentblazer-logo.png" alt="Agentblazer Club Logo" class="brand-logo" />
+        
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="nav" role="navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a class="cta active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-grid">
+      <div>
+        <h1 class="page-title">Get in Touch</h1>
+        <p class="lead">Have questions or want to join? We’d love to hear from you.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> agentblazer@anurag.edu.in</li>
+          <li><strong>Instagram:</strong> @agentblazerclub</li>
+          <li><strong>Campus:</strong> Anurag University</li>
+        </ul>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+
+        <button type="submit" class="btn primary">Send</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Agentblazer Club</strong><br />Anurag University</div>
+      <div class="social"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+      <div class="legal">© <span id="year"></span> Agentblazer Club</div>
+    </div>
+  </footer>
+
+  <!-- Optional JS: client-side validation -->
+  <script src="script.js"></script>
+</body>
+</html>

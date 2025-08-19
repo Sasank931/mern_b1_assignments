@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Events • Agentblazer Club</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="anurag-logo-2.png" alt="Anurag University Logo" class="brand-logo uni-logo" />
+        <img src="Agentblazer-logo.png" alt="Agentblazer Club Logo" class="brand-logo" />
+        
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="nav" role="navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a class="active" href="events.html">Events</a></li>
+          <li><a class="cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">Events</h1>
+
+      <!-- Upcoming (JS can inject cards here; static fallback included) -->
+      <h2 class="section-title">Upcoming Events</h2>
+      <div id="upcoming-events" class="cards-grid events-grid">
+        <!-- Static fallback -->
+        <article class="event-card">
+          <h3>AI Workshop: Agentforce Basics</h3>
+          <p class="meta">Aug 25, 2025</p>
+          <p>Hands-on training to build and deploy intelligent agents.</p>
+        </article>
+        <article class="event-card">
+          <h3>Innovation Hackathon</h3>
+          <p class="meta">Sept 15–16, 2025</p>
+          <p>24-hour sprint to solve real problems with AI and automation.</p>
+        </article>
+      </div>
+
+      <!-- Past -->
+      <h2 class="section-title">Past Events</h2>
+      <div id="past-events" class="cards-grid events-grid">
+        <article class="event-card">
+          <h3>Club Inauguration</h3>
+          <p class="meta">Aug 5, 2025</p>
+          <p>Kickoff ceremony, project expo, and guest talk on Responsible AI.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Agentblazer Club</strong><br />Anurag University</div>
+      <div class="social"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+      <div class="legal">© <span id="year"></span> Agentblazer Club</div>
+    </div>
+  </footer>
+
+  <!-- Optional: make events dynamic -->
+  <script src="script.js"></script>
+</body>
+</html>
